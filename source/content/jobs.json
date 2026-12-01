@@ -1,6 +1,40 @@
 {
-  "_comment": "Single source of truth for open roles. build.py turns each OPEN job into JobPosting structured data on its page, an ItemList on /apply/, and the /jobs.json + /jobs.xml feeds. To close a role set status to \"closed\" (it then disappears from all of them). Keep every fact here identical to what is visible on the job page. Closing dates are automatic: 14 working days after datePosted (weekends and content/holidays.json skipped). Optional per job: \"workingDaysOpen\" or an exact \"validThrough\" date. \"remote\": true marks a fully remote role.",
+  "_comment": "Single source of truth for open roles. build.py turns each OPEN job into JobPosting structured data on its page, an ItemList on /apply/, and the /jobs.json + /jobs.xml feeds. Jobs have no expiry date: a role stays open until you set its status to \"closed\" (it then disappears from all of them and its card is greyed out). Keep every fact here identical to what is visible on the job page. \"remote\": true marks a fully remote role.",
   "jobs": [
+    {
+      "id": "field-sales-officer",
+      "status": "open",
+      "title": "Field Sales Officer",
+      "url": "/apply/field-sales-officer/",
+      "locality": "Abuja",
+      "region": "FCT",
+      "datePosted": "2026-12-01",
+      "employmentType": "FULL_TIME",
+      "industry": "Sales",
+      "salary": {
+        "value": 100000,
+        "currency": "NGN",
+        "unit": "MONTH"
+      },
+      "summary": "We are hiring Field Sales Officers in Abuja. This is a full-time role paying ₦100,000 a month plus commission on sales, for self-motivated, target-driven people who can resume immediately.",
+      "responsibilities": [
+        "Visit customers and prospects in your assigned areas, present our client's products and close sales.",
+        "Meet your daily and weekly sales targets.",
+        "Build and keep good relationships with customers.",
+        "Record your visits, sales and customer feedback, and report to your supervisor."
+      ],
+      "qualifications": [
+        "Experience in field or retail sales is an advantage",
+        "Good communication and persuasion skills",
+        "Self-motivated and focused on targets",
+        "Able to move around Abuja daily and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "₦100,000 monthly salary plus commission on sales.",
+        "Other statutory benefits."
+      ]
+    },
     {
       "id": "home-chef",
       "status": "open",
@@ -20,7 +54,6 @@
       ],
       "locationLabel": "Wuye and Wuse 2, Abuja",
       "datePosted": "2026-11-22",
-      "validThrough": "2026-11-30",
       "employmentType": "FULL_TIME",
       "industry": "Hospitality",
       "experienceMonths": 24,
@@ -102,7 +135,6 @@
       "locality": "Wuye",
       "region": "FCT",
       "datePosted": "2026-11-22",
-      "validThrough": "2026-11-26",
       "employmentType": "FULL_TIME",
       "industry": "Sports & E-commerce",
       "salary": {
@@ -171,7 +203,6 @@
       "locality": "Wuse 2",
       "region": "FCT",
       "datePosted": "2026-11-22",
-      "validThrough": "2026-11-26",
       "employmentType": "FULL_TIME",
       "industry": "Health & Wellness",
       "experienceMonths": 24,
@@ -370,7 +401,6 @@
       "locality": "Kado",
       "region": "FCT",
       "datePosted": "2026-11-22",
-      "validThrough": "2026-11-26",
       "employmentType": "FULL_TIME",
       "salary": {
         "value": 450000,
@@ -526,7 +556,6 @@
       "locality": "Wuse 2",
       "region": "FCT",
       "datePosted": "2026-11-22",
-      "validThrough": "2026-11-26",
       "employmentType": "FULL_TIME",
       "industry": "Retail",
       "experienceMonths": 12,

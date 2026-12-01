@@ -351,11 +351,8 @@ JOB_TYPE_LABELS = {"FULL_TIME": "Full-time", "PART_TIME": "Part-time", "CONTRACT
 JOB_TYPE_XML = {"FULL_TIME": "fulltime", "PART_TIME": "parttime", "CONTRACTOR": "contract", "TEMPORARY": "temporary", "INTERN": "internship"}
 REGION_NAMES = {"FCT": "Abuja (FCT)"}
 
-# Every job closes automatically this many working days (Monday to Friday,
-# minus the public holidays in content/holidays.json) after its datePosted.
-# A job can override this with its own "workingDaysOpen", or set an exact
-# "validThrough" date to skip the calculation.
-DEFAULT_WORKING_DAYS_OPEN = 14
+# Jobs have no expiry date. A job stays open until it is switched off by
+# hand (set "status": "closed" in content/jobs.json).
 WAT = timezone(timedelta(hours=1))
 
 
@@ -367,53 +364,19 @@ def today_wat():
     return datetime.now(WAT).date()
 
 
-def load_holidays():
-    if not HOLIDAYS_FILE.exists():
-        return set()
-    return {date.fromisoformat(d) for d in load(HOLIDAYS_FILE).get("holidays", [])}
-
-
-def add_working_days(start, days, holidays):
-    """The date that is `days` working days after `start` (start itself is not
-    counted). Weekends and the given holidays are skipped."""
-    d, counted = start, 0
-    while counted < days:
-        d += timedelta(days=1)
-        if d.weekday() < 5 and d not in holidays:
-            counted += 1
-    return d
-
-
-def job_closing_date(job, holidays):
-    if job.get("validThrough"):
-        return date.fromisoformat(job["validThrough"][:10])
-    posted = date.fromisoformat(job["datePosted"])
-    return add_working_days(posted, job.get("workingDaysOpen", DEFAULT_WORKING_DAYS_OPEN), holidays)
-
-
 def format_long_date(d):
     return f"{d.day} {d.strftime('%B %Y')}"
 
 
 def load_all_jobs():
-    """Every job in jobs.json with its computed closing date and a live state:
-    open (accepting applications), expired (past its closing date) or closed
-    (switched off by hand)."""
+    """Every job in jobs.json with a live state: open (accepting applications)
+    or closed (switched off by hand). Jobs never expire on their own."""
     if not JOBS_FILE.exists():
         return []
-    holidays, today, jobs = load_holidays(), today_wat(), []
+    jobs = []
     for j in load(JOBS_FILE).get("jobs", []):
         j = dict(j)
-        closing = job_closing_date(j, holidays)
-        j["closingDate"] = closing
-        # validThrough is end of the closing day, Nigeria time.
-        j["validThrough"] = closing.isoformat() + "T23:59:59+01:00"
-        if j.get("status") != "open":
-            j["state"] = "closed"
-        elif today > closing:
-            j["state"] = "expired"
-        else:
-            j["state"] = "open"
+        j["state"] = "open" if j.get("status") == "open" else "closed"
         jobs.append(j)
     return jobs
 
@@ -508,7 +471,6 @@ def build_jobposting_schema(job):
         schema["experienceRequirements"] = {"@type": "OccupationalExperienceRequirements", "monthsOfExperience": job["experienceMonths"]}
     if job.get("industry"):
         schema["industry"] = job["industry"]
-    schema["validThrough"] = job["validThrough"]
     if job.get("salary"):
         s = job["salary"]
         schema["baseSalary"] = {
@@ -524,12 +486,11 @@ def build_jobposting_schema(job):
 
 
 def apply_job_page_state(data, job):
-    """Show the closing date on an open job's page. Once the job has closed,
-    replace the application form with a notice (Google requires that a job
-    which is no longer open does not keep job markup or a live application)."""
+    """An open job's page is left as written. Once the job has been closed by
+    hand, replace the application form with a notice (Google requires that a
+    job which is no longer open does not keep job markup or a live application)."""
     hero = data.setdefault("hero", {})
     if job["state"] == "open":
-        hero["sub"] = (hero.get("sub", "") + f" Closing date: {format_long_date(job['closingDate'])}.").strip()
         return
     hero["eyebrow"] = "Position Closed"
     hero["sub"] = "Applications for this role have closed. See our other open roles on the careers page."
@@ -539,8 +500,8 @@ def apply_job_page_state(data, job):
 
 
 def mark_careers_cards(data, all_jobs):
-    """On the careers hub, show each open job's closing date and turn the card
-    of a closed or expired job into a disabled, greyed-out 'Closed' card."""
+    """On the careers hub, turn the card of a closed job into a disabled,
+    greyed-out 'Closed' card."""
     by_url = {j["url"]: j for j in all_jobs}
     for sec in data.get("sections", []):
         if sec.get("type") != "job-cards":
@@ -549,14 +510,11 @@ def mark_careers_cards(data, all_jobs):
             job = by_url.get(card.get("href"))
             if not job:
                 continue
-            if job["state"] == "open":
-                card["closing"] = "Closes " + job["closingDate"].strftime("%d %b %Y").lstrip("0")
-                card["soon"] = (job["closingDate"] - today_wat()).days <= 5
-            else:
+            if job["state"] != "open":
                 card["active"] = False
                 card["cta_label"] = "Closed"
         # Newest first: open roles by date posted (latest at the top), then
-        # closed/expired roles by date posted. Python's sort is stable, so roles
+        # closed roles by date posted. Python's sort is stable, so roles
         # posted on the same day keep the order they have in apply.json.
         def rank(card):
             job = by_url.get(card.get("href"))
@@ -666,7 +624,6 @@ def write_job_feeds(open_jobs):
             ),
             "employmentType": j.get("employmentType"),
             "datePosted": j["datePosted"],
-            "validThrough": j["validThrough"],
             "salary": ({"currency": s["currency"], "amount": s["value"], **({"maxAmount": s["max"]} if s.get("max") else {}), "period": s["unit"], "display": job_salary_text(j)} if s else None),
             "description": job_description_text(j),
             "responsibilities": j.get("responsibilities", []),
@@ -686,7 +643,6 @@ def write_job_feeds(open_jobs):
                 f"    <referencenumber><![CDATA[{j['id']}]]></referencenumber>",
                 f"    <url><![CDATA[{SITE_URL + j['url']}]]></url>",
                 f"    <company><![CDATA[{SITE_NAME}]]></company>",
-                f"    <expirationdate><![CDATA[{j['closingDate'].isoformat()}]]></expirationdate>",
                 *(
                     ["    <remote><![CDATA[true]]></remote>"]
                     if j.get("remote")
@@ -804,7 +760,7 @@ def build_search_index(header=True):
 # Built AFTER every page has been rendered: the finished HTML in dist/ is
 # crawled, so any page that is published is searchable automatically (no list
 # to maintain). Pages marked noindex (and /search/ itself) are left out, as are
-# the application pages of roles that are closed or past their closing date.
+# the application pages of roles that have been closed.
 # SEARCH_KEYWORDS adds plain-language words a visitor might type for a page
 # that the page text itself does not contain (e.g. "jobs" for the careers hub).
 SEARCH_KEYWORDS = {
@@ -1079,8 +1035,8 @@ def render_json_page(json_path: Path):
         schema.extend(build_realestate_listing_schema(data, route))
 
     # Careers: JobPosting on each open job's page, and an ItemList of all open
-    # jobs on the careers hub. Driven by content/jobs.json. A job past its
-    # closing date (or switched off by hand) loses its markup and its form.
+    # jobs on the careers hub. Driven by content/jobs.json. A job switched off
+    # by hand loses its markup and its form.
     all_jobs = load_all_jobs()
     open_jobs = [j for j in all_jobs if j["state"] == "open"]
     job = next((j for j in all_jobs if j["url"] == route["url"]), None)

@@ -1,0 +1,211 @@
+{
+  "_route": {
+    "template": "flex.html",
+    "output": "apply/field-sales-officer/index.html",
+    "url": "/apply/field-sales-officer/"
+  },
+  "meta": {
+    "title": "Field Sales Officer Job, Abuja | Traction Outsourcing",
+    "description": "Field Sales Officer job in Abuja at ₦100,000/month plus commission on sales. Full-time role. Apply online at Traction Outsourcing Limited.",
+    "image": "/images/jobs/field-sales-officer.jpg",
+    "image_height": 630,
+    "image_alt": "Smiling man in a light-blue shirt and a woman in a white hijab beside the Traction Outsourcing logo and an Apply Now button, for the Field Sales Officer job"
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tolnigeria.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Careers",
+          "item": "https://tolnigeria.com/apply/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Field Sales Officer",
+          "item": "https://tolnigeria.com/apply/field-sales-officer/"
+        }
+      ]
+    }
+  ],
+  "hero": {
+    "back": {
+      "href": "/apply/",
+      "label": "Back to Careers"
+    },
+    "eyebrow": "We Are Hiring",
+    "headline": "Field Sales Officer",
+    "sub": "We are hiring Field Sales Officers in Abuja. Full-time · ₦100,000/month plus commission on sales."
+  },
+  "sections": [
+    {
+      "type": "grid",
+      "tight": true,
+      "columns": 4,
+      "style": "icon-list",
+      "entries": [
+        {
+          "icon": "fa-map-marker-alt",
+          "title": "Abuja, FCT",
+          "text": ""
+        },
+        {
+          "icon": "fa-briefcase",
+          "title": "Full-Time Role",
+          "text": ""
+        },
+        {
+          "icon": "fa-money-bill-wave",
+          "title": "₦100,000 + Commission",
+          "text": ""
+        },
+        {
+          "icon": "fa-handshake",
+          "title": "Field Sales",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "bullet-columns",
+      "tight": true,
+      "lists": [
+        {
+          "heading": "Job Description",
+          "items": [
+            "Visit customers and prospects in your assigned areas, present our client's products and close sales.",
+            "Meet your daily and weekly sales targets.",
+            "Build and keep good relationships with customers.",
+            "Record your visits, sales and customer feedback, and report to your supervisor."
+          ]
+        },
+        {
+          "heading": "Requirements",
+          "items": [
+            "Experience in field or retail sales is an advantage.",
+            "Good communication and persuasion skills.",
+            "Self-motivated and focused on targets.",
+            "Able to move around Abuja daily and resume immediately."
+          ]
+        },
+        {
+          "heading": "Benefits",
+          "items": [
+            "₦100,000 monthly salary plus commission on sales.",
+            "Other statutory benefits."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "id": "apply-form",
+      "tight": true,
+      "heading": "Application Form",
+      "sub": "Please fill in every field. Your CV must be uploaded as a PDF file.",
+      "notice": "DO NOT APPLY MORE THAN ONCE. DOUBLE APPLICATIONS WILL BE DISQUALIFIED",
+      "form_id": "applyForm",
+      "form_max_width": "720px",
+      "button": "Submit Application",
+      "success_message": "Thank you for your application. We will reach out to qualified candidates.",
+      "fields": [
+        {
+          "name": "fullName",
+          "placeholder": "Full Name",
+          "input_type": "text",
+          "required": true,
+          "minlength": 2
+        },
+        {
+          "name": "gender",
+          "placeholder": "Gender",
+          "input_type": "select",
+          "required": true,
+          "options": [
+            "Male",
+            "Female"
+          ]
+        },
+        {
+          "name": "age",
+          "placeholder": "Age",
+          "input_type": "number",
+          "required": true,
+          "min": 16,
+          "max": 70,
+          "title": "Enter your age in years"
+        },
+        {
+          "name": "phone",
+          "placeholder": "Phone Number (11 digits), e.g. 08052033145",
+          "input_type": "tel",
+          "digits": 11,
+          "required": true,
+          "title": "Enter your 11-digit phone number, numbers only (e.g. 08052033145)"
+        },
+        {
+          "name": "email",
+          "placeholder": "Email Address",
+          "input_type": "email",
+          "required": true,
+          "title": "Enter a valid email address"
+        },
+        {
+          "name": "resumeImmediately",
+          "placeholder": "Can you resume immediately?",
+          "input_type": "select",
+          "required": true,
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "name": "livesInAbuja",
+          "placeholder": "Do you currently live in Abuja?",
+          "input_type": "select",
+          "required": true,
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "name": "yearsExperience",
+          "placeholder": "Years of sales experience",
+          "input_type": "select",
+          "required": true,
+          "options": [
+            "None",
+            "Less than 1 year",
+            "1 to 2 years",
+            "3 to 5 years",
+            "More than 5 years"
+          ]
+        },
+        {
+          "name": "cv",
+          "placeholder": "Upload Your CV",
+          "input_type": "file",
+          "accept": ".pdf,application/pdf",
+          "required": true,
+          "help": "PDF only, max 5MB."
+        }
+      ]
+    }
+  ],
+  "scripts": [
+    "/js/form-guard.js",
+    "/js/apply-fields.js",
+    "/js/apply-field-sales-officer-form.js"
+  ]
+}
