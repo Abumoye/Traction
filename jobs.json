@@ -5,6 +5,617 @@
     "logo": "https://tolnigeria.com/images/traction-outsourcing-logo.png"
   },
   "careersPage": "https://tolnigeria.com/apply/",
-  "lastUpdated": "",
-  "jobs": []
+  "lastUpdated": "2026-12-01",
+  "jobs": [
+    {
+      "id": "field-sales-officer",
+      "title": "Field Sales Officer",
+      "url": "https://tolnigeria.com/apply/field-sales-officer/",
+      "applyUrl": "https://tolnigeria.com/apply/field-sales-officer/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Abuja",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-12-01",
+      "salary": {
+        "currency": "NGN",
+        "amount": 100000,
+        "period": "MONTH",
+        "display": "₦100,000/month"
+      },
+      "description": "We are hiring Field Sales Officers in Abuja. This is a full-time role paying ₦100,000 a month plus commission on sales, for self-motivated, target-driven people who can resume immediately.\nResponsibilities: Visit customers and prospects in your assigned areas, present our client's products and close sales. Meet your daily and weekly sales targets. Build and keep good relationships with customers. Record your visits, sales and customer feedback, and report to your supervisor.\nRequirements: Experience in field or retail sales is an advantage Good communication and persuasion skills Self-motivated and focused on targets Able to move around Abuja daily and resume immediately CV Required (PDF)\nBenefits: ₦100,000 monthly salary plus commission on sales. Other statutory benefits.",
+      "responsibilities": [
+        "Visit customers and prospects in your assigned areas, present our client's products and close sales.",
+        "Meet your daily and weekly sales targets.",
+        "Build and keep good relationships with customers.",
+        "Record your visits, sales and customer feedback, and report to your supervisor."
+      ],
+      "qualifications": [
+        "Experience in field or retail sales is an advantage",
+        "Good communication and persuasion skills",
+        "Self-motivated and focused on targets",
+        "Able to move around Abuja daily and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "₦100,000 monthly salary plus commission on sales.",
+        "Other statutory benefits."
+      ],
+      "industry": "Sales"
+    },
+    {
+      "id": "home-chef",
+      "title": "Home Chef",
+      "url": "https://tolnigeria.com/apply/home-chef/",
+      "applyUrl": "https://tolnigeria.com/apply/home-chef/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Wuye",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-11-22",
+      "salary": {
+        "currency": "NGN",
+        "amount": 250000,
+        "period": "MONTH",
+        "display": "₦250,000/month"
+      },
+      "description": "We are hiring a Home Chef for a household in Wuye and Wuse 2, Abuja. This is a full-time, onsite role with accommodation and weekly days off.\nResponsibilities: Plan and cook daily meals for the household to a consistently high standard. Prepare dishes to suit the household's tastes and any dietary needs. Plan weekly menus and portions, and suggest new dishes. Keep the kitchen clean and follow food safety and hygiene standards. Monitor kitchen stock, buy or request groceries and keep waste low.\nRequirements: Certificate from a culinary school At least 2 years' experience as a chef Good communication skills Presentable and able to work with little to no supervision Able to work in Wuye and Wuse 2, Abuja and resume immediately CV Required (PDF)\nBenefits: Accommodation. Weekly days off.",
+      "responsibilities": [
+        "Plan and cook daily meals for the household to a consistently high standard.",
+        "Prepare dishes to suit the household's tastes and any dietary needs.",
+        "Plan weekly menus and portions, and suggest new dishes.",
+        "Keep the kitchen clean and follow food safety and hygiene standards.",
+        "Monitor kitchen stock, buy or request groceries and keep waste low."
+      ],
+      "qualifications": [
+        "Certificate from a culinary school",
+        "At least 2 years' experience as a chef",
+        "Good communication skills",
+        "Presentable and able to work with little to no supervision",
+        "Able to work in Wuye and Wuse 2, Abuja and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Accommodation.",
+        "Weekly days off."
+      ],
+      "industry": "Hospitality"
+    },
+    {
+      "id": "paid-internship",
+      "title": "Paid Internship Programme",
+      "url": "https://tolnigeria.com/apply/paid-internship/",
+      "applyUrl": "https://tolnigeria.com/apply/paid-internship/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Abuja",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-11-04",
+      "salary": null,
+      "description": "We are hiring corps members and graduates for a paid internship programme with our client in the real estate sector in Lagos (Ibeju-Lekki) and Abuja. No experience needed. Selected candidates will be trained for 6 to 12 months.\nResponsibilities: Join a paid internship programme with our client in the real estate sector in Lagos (Ibeju Lekki) and Abuja. Be trained for 6 to 12 months, learning how the business works from the people who run it. Support the team with day-to-day tasks as you learn. No experience is needed: selected candidates are trained from the start.\nRequirements: A serving corps member or a graduate of a Nigerian university No previous experience needed Good communication skills and a willingness to learn Able to work full time in Lagos (Ibeju Lekki) and/or Abuja CV Required (PDF)\nBenefits: Paid internship. 6 to 12 months of training.",
+      "responsibilities": [
+        "Join a paid internship programme with our client in the real estate sector in Lagos (Ibeju Lekki) and Abuja.",
+        "Be trained for 6 to 12 months, learning how the business works from the people who run it.",
+        "Support the team with day-to-day tasks as you learn.",
+        "No experience is needed: selected candidates are trained from the start."
+      ],
+      "qualifications": [
+        "A serving corps member or a graduate of a Nigerian university",
+        "No previous experience needed",
+        "Good communication skills and a willingness to learn",
+        "Able to work full time in Lagos (Ibeju Lekki) and/or Abuja",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Paid internship.",
+        "6 to 12 months of training."
+      ],
+      "industry": "Real Estate"
+    },
+    {
+      "id": "sports-product-manager",
+      "title": "Sports Sales Manager",
+      "url": "https://tolnigeria.com/apply/sports-product-manager/",
+      "applyUrl": "https://tolnigeria.com/apply/sports-product-manager/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Wuye",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-11-22",
+      "salary": {
+        "currency": "NGN",
+        "amount": 250000,
+        "period": "MONTH",
+        "display": "₦250,000/month"
+      },
+      "description": "We are hiring a Sports Sales Manager in Wuye, Abuja. This is a full-time role, and the salary of ₦250,000 per month is negotiable.\nResponsibilities: Plan, source and manage the range of sports products sold online. Create and update product listings with clear descriptions, photos and prices. Track stock, sales and customer feedback, and recommend what to stock next. Work with suppliers, the sales team and customer service to keep the store running smoothly.\nRequirements: Experience in e-commerce, product management, and sales A love for sports or sporting activities, with good knowledge of sports products Good communication, organisation and analytical skills Must be able to use Microsoft Word and Excel Able to commute to Wuye, Abuja CV Required (PDF)\nBenefits: Other statutory benefits.",
+      "responsibilities": [
+        "Plan, source and manage the range of sports products sold online.",
+        "Create and update product listings with clear descriptions, photos and prices.",
+        "Track stock, sales and customer feedback, and recommend what to stock next.",
+        "Work with suppliers, the sales team and customer service to keep the store running smoothly."
+      ],
+      "qualifications": [
+        "Experience in e-commerce, product management, and sales",
+        "A love for sports or sporting activities, with good knowledge of sports products",
+        "Good communication, organisation and analytical skills",
+        "Must be able to use Microsoft Word and Excel",
+        "Able to commute to Wuye, Abuja",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Other statutory benefits."
+      ],
+      "industry": "Sports & E-commerce"
+    },
+    {
+      "id": "operations-manager",
+      "title": "Operations Manager",
+      "url": "https://tolnigeria.com/apply/operations-manager/",
+      "applyUrl": "https://tolnigeria.com/apply/operations-manager/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Wuse 2",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-10-30",
+      "salary": {
+        "currency": "NGN",
+        "amount": 200000,
+        "period": "MONTH",
+        "display": "₦200,000/month"
+      },
+      "description": "We are hiring a Operations Manager for a health and wellness business in Wuse 2, Abuja. This is a full-time, onsite role.\nResponsibilities: Oversee the day-to-day running of the store and make sure daily tasks are done on time. Supervise and schedule staff, and keep service and hygiene standards high. Manage stock and supplies, and make sure products are available for customers. Handle customer complaints and escalations, and report on sales and operations to the owner.\nRequirements: At least 2 years' experience in operations, store management or a similar role Good leadership, organisation and communication skills Able to work with little to no supervision Able to commute to Wuse 2, Abuja and resume immediately CV Required (PDF)\nBenefits: Other statutory benefits.",
+      "responsibilities": [
+        "Oversee the day-to-day running of the store and make sure daily tasks are done on time.",
+        "Supervise and schedule staff, and keep service and hygiene standards high.",
+        "Manage stock and supplies, and make sure products are available for customers.",
+        "Handle customer complaints and escalations, and report on sales and operations to the owner."
+      ],
+      "qualifications": [
+        "At least 2 years' experience in operations, store management or a similar role",
+        "Good leadership, organisation and communication skills",
+        "Able to work with little to no supervision",
+        "Able to commute to Wuse 2, Abuja and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Other statutory benefits."
+      ],
+      "industry": "Health & Wellness"
+    },
+    {
+      "id": "customer-service",
+      "title": "Customer Service",
+      "url": "https://tolnigeria.com/apply/customer-service/",
+      "applyUrl": "https://tolnigeria.com/apply/customer-service/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Wuse 2",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-11-22",
+      "salary": {
+        "currency": "NGN",
+        "amount": 100000,
+        "period": "MONTH",
+        "display": "₦100,000/month"
+      },
+      "description": "We are hiring a Customer Service for a health and wellness business in Wuse 2, Abuja. This is a full-time, onsite role.\nResponsibilities: Welcome and assist customers who walk into the store, and recommend suitable products. Respond to customer enquiries and messages online (WhatsApp, social media and calls). Record orders accurately and follow up so customers are satisfied. Handle complaints politely and pass on issues that need a manager.\nRequirements: At least 2 years' experience in customer service, sales or a similar role Good communication skills, in person and in writing Friendly, patient and presentable Comfortable using a phone, WhatsApp and basic computer tools Able to commute to Wuse 2, Abuja and resume immediately CV Required (PDF)\nBenefits: Other statutory benefits.",
+      "responsibilities": [
+        "Welcome and assist customers who walk into the store, and recommend suitable products.",
+        "Respond to customer enquiries and messages online (WhatsApp, social media and calls).",
+        "Record orders accurately and follow up so customers are satisfied.",
+        "Handle complaints politely and pass on issues that need a manager."
+      ],
+      "qualifications": [
+        "At least 2 years' experience in customer service, sales or a similar role",
+        "Good communication skills, in person and in writing",
+        "Friendly, patient and presentable",
+        "Comfortable using a phone, WhatsApp and basic computer tools",
+        "Able to commute to Wuse 2, Abuja and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Other statutory benefits."
+      ],
+      "industry": "Health & Wellness"
+    },
+    {
+      "id": "salon-manager",
+      "title": "Salon Manager",
+      "url": "https://tolnigeria.com/apply/salon-manager/",
+      "applyUrl": "https://tolnigeria.com/apply/salon-manager/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Asokoro",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-10-30",
+      "salary": {
+        "currency": "NGN",
+        "amount": 200000,
+        "period": "MONTH",
+        "display": "₦200,000/month"
+      },
+      "description": "We are hiring a Salon Manager for a unisex salon in NAF Valley Estate, Asokoro, Abuja. This is a full-time, onsite role.\nResponsibilities: Run the salon day to day and keep it clean, organised and welcoming for customers. Supervise and schedule the barbers, stylists, nail technicians and other salon workers, and keep service standards high. Manage salon inventory: track products and supplies, reorder before stock runs out and report on stock levels. Handle customer bookings, complaints and feedback, and keep the owner updated on staff, stock and daily activity.\nRequirements: Good skills in managing inventory Good skills in managing barbers, stylists, nail technicians and other salon workers Able to commute to NAF Valley Estate, Asokoro, Abuja and resume immediately CV Required (PDF)\nBenefits: Other statutory benefits.",
+      "responsibilities": [
+        "Run the salon day to day and keep it clean, organised and welcoming for customers.",
+        "Supervise and schedule the barbers, stylists, nail technicians and other salon workers, and keep service standards high.",
+        "Manage salon inventory: track products and supplies, reorder before stock runs out and report on stock levels.",
+        "Handle customer bookings, complaints and feedback, and keep the owner updated on staff, stock and daily activity."
+      ],
+      "qualifications": [
+        "Good skills in managing inventory",
+        "Good skills in managing barbers, stylists, nail technicians and other salon workers",
+        "Able to commute to NAF Valley Estate, Asokoro, Abuja and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Other statutory benefits."
+      ],
+      "industry": "Beauty & Personal Care"
+    },
+    {
+      "id": "social-media-manager",
+      "title": "Social Media Manager",
+      "url": "https://tolnigeria.com/apply/social-media-manager/",
+      "applyUrl": "https://tolnigeria.com/apply/social-media-manager/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Kado Estate",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-10-28",
+      "salary": {
+        "currency": "NGN",
+        "amount": 150000,
+        "period": "MONTH",
+        "display": "₦150,000/month"
+      },
+      "description": "We are hiring a Social Media Manager for a real estate company in Kado Estate, Abuja. This is a full-time, onsite role.\nResponsibilities: Manage the company's social media pages (Instagram, TikTok, Facebook, YouTube and X) and keep them active and on brand. Create content, and shoot and edit short videos (including with CapCut), to promote the company's properties. Run and monitor paid ads where needed, and report on reach and enquiries. Reply to comments and messages and pass on enquiries to the sales team.\nRequirements: Good skills in content creation, video editing and social media management Good communication skills Presentable and able to work with little to no supervision Able to commute to Kado Estate, Abuja and resume immediately CV Required (PDF)\nBenefits: Other statutory benefits.",
+      "responsibilities": [
+        "Manage the company's social media pages (Instagram, TikTok, Facebook, YouTube and X) and keep them active and on brand.",
+        "Create content, and shoot and edit short videos (including with CapCut), to promote the company's properties.",
+        "Run and monitor paid ads where needed, and report on reach and enquiries.",
+        "Reply to comments and messages and pass on enquiries to the sales team."
+      ],
+      "qualifications": [
+        "Good skills in content creation, video editing and social media management",
+        "Good communication skills",
+        "Presentable and able to work with little to no supervision",
+        "Able to commute to Kado Estate, Abuja and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Other statutory benefits."
+      ],
+      "industry": "Real Estate"
+    },
+    {
+      "id": "pastry-chef-assistant",
+      "title": "Pastry Chef (Assistant)",
+      "url": "https://tolnigeria.com/apply/pastry-chef-assistant/",
+      "applyUrl": "https://tolnigeria.com/apply/pastry-chef-assistant/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Maitama",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-10-28",
+      "salary": {
+        "currency": "NGN",
+        "amount": 200000,
+        "period": "MONTH",
+        "display": "₦200,000/month"
+      },
+      "description": "We are hiring a Pastry Chef (Assistant) for a restaurant in Maitama, Abuja. This is a full-time, onsite role.\nResponsibilities: Assist the pastry chef in preparing and baking pastries, cakes, bread and desserts to the restaurant's standard. Prepare doughs, fillings, ingredients and decorations ahead of service. Keep the pastry section clean and follow food safety and hygiene standards. Help monitor stock and report shortages.\nRequirements: At least 2 years' relevant pastry or kitchen experience Good communication skills Presentable and able to work with little to no supervision Able to commute to Maitama, Abuja and resume immediately CV Required (PDF)\nBenefits: Other statutory benefits.",
+      "responsibilities": [
+        "Assist the pastry chef in preparing and baking pastries, cakes, bread and desserts to the restaurant's standard.",
+        "Prepare doughs, fillings, ingredients and decorations ahead of service.",
+        "Keep the pastry section clean and follow food safety and hygiene standards.",
+        "Help monitor stock and report shortages."
+      ],
+      "qualifications": [
+        "At least 2 years' relevant pastry or kitchen experience",
+        "Good communication skills",
+        "Presentable and able to work with little to no supervision",
+        "Able to commute to Maitama, Abuja and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Other statutory benefits."
+      ],
+      "industry": "Hospitality"
+    },
+    {
+      "id": "sous-chef",
+      "title": "Sous Chef",
+      "url": "https://tolnigeria.com/apply/sous-chef/",
+      "applyUrl": "https://tolnigeria.com/apply/sous-chef/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Maitama",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-10-28",
+      "salary": {
+        "currency": "NGN",
+        "amount": 550000,
+        "period": "MONTH",
+        "display": "₦550,000/month"
+      },
+      "description": "We are hiring a Sous Chef for a restaurant in Maitama, Abuja. This is a full-time, onsite role.\nResponsibilities: Support the head chef in running the kitchen day to day and lead the cooks during service. Prepare and cook dishes to a consistent standard and check quality before food leaves the kitchen. Supervise kitchen staff and enforce food safety and hygiene standards. Help with stock control, ordering and keeping waste low.\nRequirements: At least 2 years' experience as a sous chef or in a similar kitchen role Good communication skills Presentable and able to work with little to no supervision Able to commute to Maitama, Abuja and resume immediately CV Required (PDF)\nBenefits: Other statutory benefits.",
+      "responsibilities": [
+        "Support the head chef in running the kitchen day to day and lead the cooks during service.",
+        "Prepare and cook dishes to a consistent standard and check quality before food leaves the kitchen.",
+        "Supervise kitchen staff and enforce food safety and hygiene standards.",
+        "Help with stock control, ordering and keeping waste low."
+      ],
+      "qualifications": [
+        "At least 2 years' experience as a sous chef or in a similar kitchen role",
+        "Good communication skills",
+        "Presentable and able to work with little to no supervision",
+        "Able to commute to Maitama, Abuja and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Other statutory benefits."
+      ],
+      "industry": "Hospitality"
+    },
+    {
+      "id": "storekeeping-assistant-kuje",
+      "title": "Storekeeping Assistant",
+      "url": "https://tolnigeria.com/apply/storekeeping-assistant-kuje/",
+      "applyUrl": "https://tolnigeria.com/apply/storekeeping-assistant-kuje/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Kuje",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-10-02",
+      "salary": {
+        "currency": "NGN",
+        "amount": 100000,
+        "period": "MONTH",
+        "display": "₦100,000/month"
+      },
+      "description": "We are hiring a Storekeeping Assistant for a production company in Kuje, Abuja.\nResponsibilities: Receive, check and record incoming materials and finished goods. Issue items to production staff and keep accurate stock records. Keep the store clean, organised and secure, and report any shortages.\nRequirements: Minimum of OND or HND CV Required (PDF)\nBenefits: Accommodation available. Hands-on experience in a production company. Other statutory benefits.",
+      "responsibilities": [
+        "Receive, check and record incoming materials and finished goods.",
+        "Issue items to production staff and keep accurate stock records.",
+        "Keep the store clean, organised and secure, and report any shortages."
+      ],
+      "qualifications": [
+        "Minimum of OND or HND",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Accommodation available.",
+        "Hands-on experience in a production company.",
+        "Other statutory benefits."
+      ]
+    },
+    {
+      "id": "real-estate-sales-manager-100",
+      "title": "Real Estate Sales Manager",
+      "url": "https://tolnigeria.com/apply/real-estate-sales-manager-100/",
+      "applyUrl": "https://tolnigeria.com/apply/real-estate-sales-manager-100/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Kado",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-11-22",
+      "salary": {
+        "currency": "NGN",
+        "amount": 450000,
+        "period": "MONTH",
+        "display": "₦450,000/month"
+      },
+      "description": "We are hiring a Real Estate Sales Manager in Kado, Abuja. This is a sales-driven role with a real estate focus.\nRequirements: CV Required (PDF)",
+      "responsibilities": [],
+      "qualifications": [
+        "CV Required (PDF)"
+      ],
+      "benefits": []
+    },
+    {
+      "id": "accountant",
+      "title": "Accountant",
+      "url": "https://tolnigeria.com/apply/accountant/",
+      "applyUrl": "https://tolnigeria.com/apply/accountant/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Gwarimpa",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-11-06",
+      "salary": {
+        "currency": "NGN",
+        "amount": 400000,
+        "maxAmount": 600000,
+        "period": "MONTH",
+        "display": "₦400,000 - ₦600,000/month"
+      },
+      "description": "We are hiring an Accountant in Gwarimpa, Abuja. This is a full-time, onsite role for an experienced accountant with 5 to 8 years' experience.\nResponsibilities: Keep accurate books of account and prepare regular ledger and bank reconciliations. Prepare and file tax and other statutory returns on time. Prepare monthly financial reports for management.\nRequirements: B.Sc or HND in Accounting, Finance or a related field ICAN or ACCA (certified or part-qualified) 5 to 8 Years' Experience in Accounting Knowledge of Nigerian tax rules CV Required (PDF)\nBenefits: Professional development support. Performance bonus. Other statutory benefits.",
+      "responsibilities": [
+        "Keep accurate books of account and prepare regular ledger and bank reconciliations.",
+        "Prepare and file tax and other statutory returns on time.",
+        "Prepare monthly financial reports for management."
+      ],
+      "qualifications": [
+        "B.Sc or HND in Accounting, Finance or a related field",
+        "ICAN or ACCA (certified or part-qualified)",
+        "5 to 8 Years' Experience in Accounting",
+        "Knowledge of Nigerian tax rules",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Professional development support.",
+        "Performance bonus.",
+        "Other statutory benefits."
+      ],
+      "industry": "Accounting"
+    },
+    {
+      "id": "tech-sales-closer",
+      "title": "Tech Sales Closer",
+      "url": "https://tolnigeria.com/apply/tech-sales-closer/",
+      "applyUrl": "https://tolnigeria.com/apply/tech-sales-closer/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "remote": true,
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-10-12",
+      "salary": {
+        "currency": "NGN",
+        "amount": 100000,
+        "period": "MONTH",
+        "display": "₦100,000/month"
+      },
+      "description": "We are hiring a Tech Sales Closer for our sales team. This is a remote role open to applicants in Nigeria, with a base pay of ₦100,000 per month plus uncapped commission on closed deals.\nResponsibilities: Close warm leads by taking qualified prospects from first call through to a signed deal. Keep a clear pipeline: record every lead, follow up on proposals and report on deals closed. Work to a monthly sales target.\nRequirements: 2 Years' Experience in Sales Proven record of closing deals CV Required (PDF)\nBenefits: Remote working arrangement. Uncapped commission on every deal you close. Other statutory benefits.",
+      "responsibilities": [
+        "Close warm leads by taking qualified prospects from first call through to a signed deal.",
+        "Keep a clear pipeline: record every lead, follow up on proposals and report on deals closed.",
+        "Work to a monthly sales target."
+      ],
+      "qualifications": [
+        "2 Years' Experience in Sales",
+        "Proven record of closing deals",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Remote working arrangement.",
+        "Uncapped commission on every deal you close.",
+        "Other statutory benefits."
+      ],
+      "workArrangement": "Remote",
+      "industry": "Sales"
+    },
+    {
+      "id": "chef",
+      "title": "Chef",
+      "url": "https://tolnigeria.com/apply/chef/",
+      "applyUrl": "https://tolnigeria.com/apply/chef/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Maitama",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-10-28",
+      "salary": {
+        "currency": "NGN",
+        "amount": 300000,
+        "period": "MONTH",
+        "display": "₦300,000/month"
+      },
+      "description": "We are hiring a Chef for a restaurant in Maitama, Abuja. This is a full-time, onsite role.\nResponsibilities: Prepare and cook meals to a consistent standard of quality for restaurant guests. Plan menus and portions, and suggest new dishes. Keep the kitchen clean and follow food safety and hygiene standards. Monitor stock, order ingredients and keep waste low.\nRequirements: At least 2 years' experience as a chef Good communication skills Presentable and able to work with little to no supervision Able to commute to Maitama, Abuja and resume immediately CV Required (PDF)\nBenefits: Other statutory benefits.",
+      "responsibilities": [
+        "Prepare and cook meals to a consistent standard of quality for restaurant guests.",
+        "Plan menus and portions, and suggest new dishes.",
+        "Keep the kitchen clean and follow food safety and hygiene standards.",
+        "Monitor stock, order ingredients and keep waste low."
+      ],
+      "qualifications": [
+        "At least 2 years' experience as a chef",
+        "Good communication skills",
+        "Presentable and able to work with little to no supervision",
+        "Able to commute to Maitama, Abuja and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Other statutory benefits."
+      ],
+      "industry": "Hospitality"
+    },
+    {
+      "id": "sales-assistant",
+      "title": "Sales Assistant",
+      "url": "https://tolnigeria.com/apply/sales-assistant/",
+      "applyUrl": "https://tolnigeria.com/apply/sales-assistant/",
+      "company": "Traction Outsourcing Limited",
+      "location": {
+        "city": "Wuse 2",
+        "state": "Abuja (FCT)",
+        "country": "Nigeria",
+        "countryCode": "NG"
+      },
+      "employmentType": "FULL_TIME",
+      "datePosted": "2026-11-22",
+      "salary": {
+        "currency": "NGN",
+        "amount": 100000,
+        "period": "MONTH",
+        "display": "₦100,000/month"
+      },
+      "description": "We are hiring a Sales Assistant for a clothing store in Wuse 2, Abuja. This is a full-time, onsite role for a presentable, confident communicator who is comfortable handling fabrics and can resume immediately.\nResponsibilities: Welcome customers, understand what they are looking for and help them choose the right clothing and fabrics. Handle, fold and display fabrics and clothing with care, and keep the shop floor tidy. Keep the store presentable and report stock and customer requests to the store management.\nRequirements: 1-2 Years' Experience in Sales or Retail Good communication skills Presentable and comfortable handling fabrics Able to commute to Wuse 2, Abuja and resume immediately CV Required (PDF)\nBenefits: Other statutory benefits.",
+      "responsibilities": [
+        "Welcome customers, understand what they are looking for and help them choose the right clothing and fabrics.",
+        "Handle, fold and display fabrics and clothing with care, and keep the shop floor tidy.",
+        "Keep the store presentable and report stock and customer requests to the store management."
+      ],
+      "qualifications": [
+        "1-2 Years' Experience in Sales or Retail",
+        "Good communication skills",
+        "Presentable and comfortable handling fabrics",
+        "Able to commute to Wuse 2, Abuja and resume immediately",
+        "CV Required (PDF)"
+      ],
+      "benefits": [
+        "Other statutory benefits."
+      ],
+      "industry": "Retail"
+    }
+  ]
 }
