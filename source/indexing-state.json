@@ -1,4 +1,21 @@
 {
   "_comment": "What Google was last told for each job page. Written by scripts/notify_google_indexing.py; do not edit by hand.",
-  "urls": {}
+  "urls": {
+    "https://tolnigeria.com/apply/accountant/": "a6e512b9bdc8f135",
+    "https://tolnigeria.com/apply/chef/": "dd6d016b6283d6ac",
+    "https://tolnigeria.com/apply/customer-service/": "7c5b08d1685006f1",
+    "https://tolnigeria.com/apply/field-sales-officer/": "2ac3aea6929ba776",
+    "https://tolnigeria.com/apply/home-chef/": "a66918e0f6d1de7d",
+    "https://tolnigeria.com/apply/operations-manager/": "9e470f9d66641826",
+    "https://tolnigeria.com/apply/paid-internship/": "79108875d59d64d2",
+    "https://tolnigeria.com/apply/pastry-chef-assistant/": "e15555b2fcff4d27",
+    "https://tolnigeria.com/apply/real-estate-sales-manager-100/": "4aa0c615ef491194",
+    "https://tolnigeria.com/apply/sales-assistant/": "1f27764c63717a09",
+    "https://tolnigeria.com/apply/salon-manager/": "137946fe2f8b94ce",
+    "https://tolnigeria.com/apply/social-media-manager/": "fa0d3f9fcdb9c165",
+    "https://tolnigeria.com/apply/sous-chef/": "4bd69a1e4592da15",
+    "https://tolnigeria.com/apply/sports-product-manager/": "02051811bf055beb",
+    "https://tolnigeria.com/apply/storekeeping-assistant-kuje/": "fe16ca274e5d4211",
+    "https://tolnigeria.com/apply/tech-sales-closer/": "2d1750c76e0159bc"
+  }
 }
