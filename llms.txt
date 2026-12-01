@@ -1,11 +1,14 @@
 # Traction Outsourcing Limited
 > HR outsourcing, corporate restructuring, and business advisory firm based in Abuja, Nigeria, serving businesses across Nigeria and Africa.
 
+Home page: https://tolnigeria.com/ . Every public page of the site is listed below and in https://tolnigeria.com/sitemap.xml (complete list of pages). Open jobs are also available as data at https://tolnigeria.com/jobs.json and https://tolnigeria.com/jobs.xml; articles as an RSS feed at https://tolnigeria.com/feed.xml.
+
 ## About
 Traction Outsourcing Limited helps Nigerian businesses fix structure, leadership, and staffing problems through HR outsourcing, corporate restructuring, staff recruitment, and executive advisory work. Founded by Prince Elijah Abumoye.
 
 ## Books & Resources
 - [Nigerian Bosses Are Bad](https://tolnigeria.com/books/): E-book by Prince Elijah Abumoye on why Nigerian workplaces are led by bosses employees call unfair or difficult, and what pressure and poor structure have to do with it. Available exclusively as an e-book, purchased via WhatsApp on this page. Also on this page: a free Nigerian Payroll Excel Template (updated for 2026 tax laws).
+- [Free Resources](https://tolnigeria.com/resources/): Free downloads and resources for HR professionals, executives and organisations across Nigeria.
 
 ## Services
 - [Staff Outsourcing](https://tolnigeria.com/services/staff-outsourcing/): Staff outsourcing for businesses across Nigeria (all 36 states and the FCT): recruitment, vetting, placement, payroll with PAYE, pension, NHF, ITF and NSITF remittances, HR administration and ongoing staff management, for industries including real estate, hospitality, retail, banks, mining, agriculture, technology, consulting firms and government ministries.
@@ -15,6 +18,21 @@ Traction Outsourcing Limited helps Nigerian businesses fix structure, leadership
 - [Startup Structuring](https://tolnigeria.com/services/startup-structuring/): Helping early-stage companies set up sound business and HR structure.
 - [Employee Training](https://tolnigeria.com/services/employee-training/): Corporate training programs for teams and leadership.
 - [Corporate Retreats](https://tolnigeria.com/services/events/): Planning and execution of corporate retreats.
+- [Free Online Class: The Basis of Organizational Restructuring in 2027](https://tolnigeria.com/services/events/structure/): Free live online class on Google Meet, Friday 16 October 2026, 3:00 PM WAT, on the basis of organizational restructuring (past event).
+- [Free Online Class: How to Build a Resilient Management Team](https://tolnigeria.com/services/events/resilient/): Free live online class on Google Meet, Friday 23 October 2026, 3:00 PM WAT, for business owners, general managers and C-suite executives (past event).
+- [T-ICR 2026 Kigali, Rwanda](https://tolnigeria.com/services/events/kigali/): Traction Outsourcing International Corporate Retreat for CEOs and executives in Kigali, Rwanda, 22 to 30 November 2026 (ticket sales closed).
+- [T-ICR 2026 Affiliate Programme](https://tolnigeria.com/services/events/kigali/affiliate/): Referral programme for the T-ICR 2026 Kigali retreat (sign-up closed).
+
+## Traction Properties
+- [Traction Properties](https://tolnigeria.com/brands/properties/): Property management and brokerage firm in Abuja, Nigeria. Properties for sale and rent.
+- [Houses For Rent in Abuja](https://tolnigeria.com/brands/properties/for-rent/): Houses for rent in Abuja through Traction Properties and Managers, with verified landlords and clear tenancy agreements.
+- [Houses For Sale in Abuja](https://tolnigeria.com/brands/properties/houses-for-sale/): Houses for sale in Abuja with verified titles and clear documentation.
+- [Estate Lands in Abuja](https://tolnigeria.com/brands/properties/estate-lands/): Affordable estate land in Abuja (Kuje, Jikwoyi, Asokoro 2, Katampe Extension 2, Guzape), from N3,000,000.
+
+## Partnerships
+- [Partnerships](https://tolnigeria.com/partnerships/): Traction Outsourcing partners with HMO, logistics, security, real estate and media brands across Nigeria.
+- [Hallmark HMO Partnership](https://tolnigeria.com/partnerships/hallmark-hmo/): Affordable HMO plans for businesses and individuals across 10,000+ hospitals in Nigeria.
+- [24/7 Virtual Client Support](https://tolnigeria.com/partnerships/24-hour-client-support/): 24/7 virtual client support connecting multinationals to a BPO, HR, recruitment and training partner in Nigeria.
 
 ## Careers & Open Jobs
 - [Careers](https://tolnigeria.com/apply/): Current job openings at Traction Outsourcing Limited in Abuja. Machine-readable list: https://tolnigeria.com/jobs.json (JSON) and https://tolnigeria.com/jobs.xml (XML feed).
@@ -33,7 +51,7 @@ Traction Outsourcing Limited helps Nigerian businesses fix structure, leadership
 - [Sales Assistant, Wuse 2, Abuja](https://tolnigeria.com/apply/sales-assistant/): Full-time, ₦100,000/month, 1-2 years' experience, clothing store. Apply online.
 - [Tech Sales Closer, Remote (Nigeria)](https://tolnigeria.com/apply/tech-sales-closer/): Remote sales role, ₦100,000/month base plus uncapped commission, 2 years' sales experience. Apply online.
 - [Storekeeping Assistant, Kuje, Abuja](https://tolnigeria.com/apply/storekeeping-assistant-kuje/): Full-time, ₦100,000/month, OND or HND required, accommodation available. Apply online.
-- [Business Strategy Officer, Remote (Nigeria)](https://tolnigeria.com/apply/business-strategy-officer/): Remote consulting role, ₦100,000/month, 2 years' experience in business development, consulting or HR. Apply online.
+- [Business Strategy Officer, Remote (Nigeria)](https://tolnigeria.com/apply/business-strategy-officer/): CLOSED, no longer accepting applications (remote consulting role).
 - [Real Estate Sales Manager, Kado, Abuja](https://tolnigeria.com/apply/real-estate-sales-manager-100/): Full-time, ₦450,000/month, sales-driven real estate role. Apply online.
 
 ## News
@@ -95,6 +113,7 @@ Every article on tolnigeria.com, newest first. Full list also at https://tolnige
 ## Other
 - [Articles & Insights](https://tolnigeria.com/articles/): Articles on HR, leadership, business structure, and outsourcing in Nigeria.
 - [Book a Call](https://tolnigeria.com/book-a-call/): Book a free clarity call with the Traction Outsourcing team.
+- [Privacy Policy](https://tolnigeria.com/privacy-policy/): How Traction Outsourcing Limited collects, uses and protects information submitted through tolnigeria.com.
 
 ## Contact
 - Head office: 26, Algiers Street, Wuse Zone 5, FCT, Abuja, Nigeria

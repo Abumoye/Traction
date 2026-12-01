@@ -34,11 +34,21 @@ User-agent: ClaudeBot
 Allow: /
 User-agent: Claude-User
 Allow: /
+User-agent: Claude-SearchBot
+Allow: /
 User-agent: anthropic-ai
 Allow: /
 
 # Google AI (Gemini, AI Overviews)
 User-agent: Google-Extended
+Allow: /
+
+# DuckDuckGo AI answers, Mistral, ByteDance
+User-agent: DuckAssistBot
+Allow: /
+User-agent: MistralAI-User
+Allow: /
+User-agent: Bytespider
 Allow: /
 
 # Perplexity
