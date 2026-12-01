@@ -1,0 +1,241 @@
+{
+  "_route": {
+    "template": "article.html",
+    "output": "articles/murphys-law-organisational-design-to-reduce-failure/index.html",
+    "url": "/articles/murphys-law-organisational-design-to-reduce-failure/"
+  },
+  "meta": {
+    "title": "Murphy's Law: Prevent Costly Business Mistakes | Traction Outsourcing",
+    "description": "If a staff member can guess wrong, someone will. Learn how SOPs, culture and design thinking help Nigerian businesses prevent costly mistakes.",
+    "image": "/images/og/og-article-murphys-law-organisational-design-to-reduce-failure.jpg",
+    "image_alt": "A frustrated customer in a brown kaftan and cap holds a blender box on a store counter and points at it, while a young sales attendant in an orange jacket opens her hands helplessly beside the cash register. Posters on the wall read \"No Returns Without Manager Approval\" and \"No Cash Refunds\", a queue of customers waits behind him, and a Traction Outsourcing sign hangs by the window."
+  },
+  "image_alt": "A frustrated customer in a brown kaftan and cap holds a blender box on a store counter and points at it, while a young sales attendant in an orange jacket opens her hands helplessly beside the cash register. Posters on the wall read \"No Returns Without Manager Approval\" and \"No Cash Refunds\", a queue of customers waits behind him, and a Traction Outsourcing sign hangs by the window.",
+  "tag": "Operations & Workplace Culture",
+  "title": "Murphy's Law: Organisational Design to Reduce Failure",
+  "byline": {
+    "author": "Traction Outsourcing Limited",
+    "date": "December 1, 2026",
+    "read_time": "6 min read"
+  },
+  "image": "/images/articles/murphys-law-organisational-design-to-reduce-failure.jpg",
+  "dek": "Murphy's Law says that if a staff member can make a wrong decision, one eventually will. The fix is organisational design: written processes that answer the common questions, a shared culture for the grey areas, and design-thinking tests that catch failures early.",
+  "sections": [
+    {
+      "type": "text",
+      "paragraphs": [
+        "Imagine a Saturday afternoon at your store in Abuja. A customer walks in with a blender he bought nine days ago. He says it stopped working, he is angry, and he wants his ₦259,000 back immediately. Your sales attendant on duty joined the company three weeks ago and nobody has told her what the store does about returns. There is no written returns procedure, only a poster on the wall, and her supervisor is not picking his phone.",
+        "She weighs four choices:"
+      ],
+      "list": [
+        {
+          "b": "Refund in cash.",
+          "t": "She can refund the full amount in cash to calm the customer down, taking the money from the register to keep the peace."
+        },
+        {
+          "b": "Offer a free replacement.",
+          "t": "She can offer him a FREE replacement from the store. She believes no customer should leave angry, and she once saw you give a friend a replacement."
+        },
+        {
+          "b": "Send him away until Monday.",
+          "t": "She can tell the customer to come back on Monday, when someone more senior can give him an answer."
+        },
+        {
+          "b": "Refuse outright.",
+          "t": "She can refuse completely, because the customer has already taken the blender home and may have used it \"anyhow\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "paragraphs": [
+        "Each choice sounds reasonable to someone, because it matches how that person was raised or trained. Your sales attendant decides to give a refund, because where she grew up, you do not let a customer leave your shop angry.",
+        "On Monday, you are furious. You never intended for your staff to give anyone cash refunds. Faulty electrical items go to the manufacturer for repair under warranty, and this particular blender shows signs that it was dropped. Now, the money is gone, the attendant gets a query with salary deductions, and the customer has learned that shouting works.",
+        "That same week, at your second branch, another sales attendant refused a customer whose product was genuinely faulty. The customer complained about the store on social media, and the video gathered over two million views on TikTok alone. Here are two staff, two wrong answers, and no rule to tell either of them the right one."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "What Murphy's Law Really Means",
+      "paragraphs": []
+    },
+    {
+      "type": "quote",
+      "text": "Anything that can go wrong, will go wrong.",
+      "cite": "Murphy's Law"
+    },
+    {
+      "type": "text",
+      "paragraphs": [
+        "The idea behind Murphy's Law started as a serious engineering lesson. Around 1949, during rocket-sled tests for the United States Air Force, engineers found that sensors on the equipment had been wired the wrong way round. They could be fitted in two ways, and they had been fitted the wrong way. The engineer Edward Murphy is credited with the remark behind the law: if there is any way to do something wrong, someone will do it that way. The better response is to design the part so that it can only go in one way.",
+        "You can see this thinking in the clipped corner of a SIM card, which lets it fit into a phone only one way. Good design does not depend on people being careful every time.",
+        "When you apply this to your business, Murphy's Law says this: if a staff member can make a wrong decision because nothing tells them the right one, then, given enough staff and enough days, one of them will."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Close the Process Gap First",
+      "paragraphs": [
+        "The first fix is to stop staff guessing which decisions they may make and which they may not. Every department should have written documents that answer the questions staff face most often. These documents go by different names, and each has its own job:"
+      ],
+      "list": [
+        {
+          "b": "Standard operating procedures (SOPs)",
+          "t": "are step-by-step instructions for a specific task, such as how to process a return, open the office or onboard a new client."
+        },
+        {
+          "b": "Policy handbooks",
+          "t": "set out the rules and the reasons behind them, such as the refund policy, the leave policy or the approval limits for spending."
+        },
+        {
+          "b": "Workflow explainers",
+          "t": "show how work moves from one person or department to the next, often as a simple chart, so staff can see who acts next."
+        },
+        {
+          "b": "Working manuals",
+          "t": "collect everything a person needs to do a particular role well, so a new hire is not left to learn by trial and error."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "paragraphs": [
+        "These documents only help if people can use them. Keep them short, write them in simple English, put them where staff actually work, and update them whenever a process changes."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Close the Culture Gap Next",
+      "paragraphs": [
+        "Written processes cannot do everything for your business. In the grey areas, staff fall back on culture, which is the shared understanding of how things are done in your business and why.",
+        "In Nigeria, a single office can bring together people from many ethnic groups, faiths, regions and family backgrounds. Each person arrives with their own idea of respect, urgency, loyalty and good service. To one staff member, \"the customer is king\" means giving them whatever they ask for. To another, it means protecting the business from customers trying to cheat it. An instruction like \"handle it\" or \"use your initiative\" can mean ten different things to ten different people.",
+        "So companies must make their values clear and practical. Show staff what good service looks like here, with real examples of right and wrong decisions. Train managers to explain the reason behind each rule, so staff can apply that reason when the rule runs out.",
+        "Clients can never see your intentions. They see the refund that was refused, the late delivery and the reply that never came."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Use Design Thinking to Find Failures Early",
+      "paragraphs": [
+        "Design thinking is a way of solving problems by studying how people actually experience a product or process, then fixing the design instead of blaming the user. A few tools from this approach help businesses fix failures before they happen.",
+        "<strong>The Norman Door test.</strong> As we explained in <a href=\"/articles/norman-door-test-business-systems/\">The Norman Door Test</a>, ask whether a new staff member or client could complete a step correctly without asking anyone. If most people would hesitate, the process needs a clearer signal.",
+        "<strong>Error-proofing.</strong> Borrowed from manufacturing, this means building the process so that mistakes become hard to make. A payment that cannot be released without a second approval, or a form that cannot be submitted with a missing field, are simple examples.",
+        "<strong>Stress inoculation.</strong> As we covered in <a href=\"/articles/stress-inoculation-preparing-management-for-adversity/\">Stress Inoculation: Preparing Your Management for Adversity</a>, staff and managers who rehearse difficult situations in a safe setting handle them far better when they happen for real. Role-play the angry customer, the missing delivery and the system outage before they arrive."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Why This Matters More in 2027",
+      "paragraphs": [
+        "Going into 2027, customers and clients have more ways to judge a business in public, from social media to online reviews. A mistake a business once absorbed quietly can now mean a lost contract or a complaint that stays online for years. Reducing avoidable mistakes now costs far less than cleaning them up later."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "The Practical Takeaway",
+      "paragraphs": [
+        "Murphy's Law will keep working in your business whether you plan for it or not. What you control is whether your staff meet each problem with a clear process and a shared culture, or with a guess. Test your processes before your clients test them for you.",
+        "Traction Outsourcing Limited helps businesses across Nigeria close these gaps. Our <a href=\"/services/business-advisory/\">HR consulting team</a> writes standard operating procedures, policy handbooks, workflow explainers and working manuals that fit how your business actually runs. Our <a href=\"/services/employee-training/\">corporate training</a> builds the shared culture and judgement your staff need for the situations no document can cover. Our <a href=\"/articles/corporate-retreats-applications-open/\">corporate retreats</a> give your leadership team time away from daily pressure to rehearse difficult scenarios and agree on how the company should respond. To get started, book a call at <a href=\"/book-a-call/\">tolnigeria.com/book-a-call/</a>, call 0707 870 7777, or email <a href=\"mailto:partner@tolnigeria.com\">partner@tolnigeria.com</a>."
+      ]
+    },
+    {
+      "type": "contact",
+      "heading": "Ways to reach us",
+      "items": [
+        {
+          "icon": "fas fa-calendar-check",
+          "label": "Book a call",
+          "value": "Book a call at tolnigeria.com/book-a-call/",
+          "href": "/book-a-call/"
+        },
+        {
+          "icon": "fas fa-clipboard-list",
+          "label": "Book a service",
+          "value": "Fill our service booking form",
+          "href": "#request-consultation",
+          "popup": true
+        },
+        {
+          "icon": "fas fa-phone",
+          "label": "Call our hotline",
+          "value": "0707 870 7777",
+          "href": "tel:+2347078707777"
+        },
+        {
+          "icon": "fas fa-envelope",
+          "label": "Email us",
+          "value": "partner@tolnigeria.com",
+          "href": "mailto:partner@tolnigeria.com"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Close the Gaps Before Your Staff Have to Guess",
+    "text": "Tell us where your staff most often have to guess and our team will help you write the processes and build the culture that remove the guesswork.",
+    "button": "Book Your Free 30-Minute Call",
+    "popup": true
+  },
+  "faq": {
+    "entries": [
+      {
+        "q": "What is Murphy's Law in business?",
+        "a": "Murphy's Law says that anything that can go wrong, will go wrong. In business it means that if a staff member can make a wrong decision because nothing tells them the right one, then, given enough staff and enough days, someone will make it. The remedy is to design processes and culture so that the right choice is clear."
+      },
+      {
+        "q": "Which written documents help prevent staff mistakes?",
+        "a": "Four kinds of document help: standard operating procedures (step-by-step instructions for a task), policy handbooks (rules and the reasons behind them), workflow explainers (how work moves between people and departments) and working manuals (everything a person needs to do a role well). They only work if they are short, written in simple English, kept where staff actually work and updated whenever a process changes."
+      },
+      {
+        "q": "Why does culture matter when a process is already written down?",
+        "a": "Written processes cannot cover every situation. In the grey areas staff fall back on culture, the shared understanding of how things are done and why. A Nigerian office can bring together many backgrounds, so a phrase like \"the customer is king\" can mean different things to different people. Companies should make their values clear, show real examples of right and wrong decisions, and train managers to explain the reason behind each rule."
+      },
+      {
+        "q": "How can a business find failures before they happen?",
+        "a": "Three design-thinking tools help. The Norman Door test asks whether a new staff member could complete a step correctly without asking anyone. Error-proofing builds the process so mistakes are hard to make, for example a payment that needs a second approval. Stress inoculation has staff and managers rehearse difficult situations, such as an angry customer or a system outage, in a safe setting before they happen for real."
+      }
+    ]
+  },
+  "sidebar": {
+    "services": [
+      {
+        "title": "Corporate Trainings",
+        "href": "/services/employee-training/"
+      },
+      {
+        "title": "Business Advisory",
+        "href": "/services/business-advisory/"
+      },
+      {
+        "title": "Corporate Restructuring",
+        "href": "/services/corporate-restructuring/"
+      },
+      {
+        "title": "Staff Outsourcing & Payroll",
+        "href": "/services/staff-outsourcing/"
+      },
+      {
+        "title": "Startup Structuring",
+        "href": "/services/startup-structuring/"
+      }
+    ],
+    "insights": [
+      {
+        "title": "The Norman Door Test: Applying Design Thinking to How Your Business Actually Runs",
+        "href": "/articles/norman-door-test-business-systems/"
+      },
+      {
+        "title": "Stress Inoculation: Preparing Your Management for Adversity",
+        "href": "/articles/stress-inoculation-preparing-management-for-adversity/"
+      },
+      {
+        "title": "How to Build a Resilient Management Team: A Guide for Nigerian CEOs",
+        "href": "/articles/how-to-build-resilient-management-team-nigeria/"
+      },
+      {
+        "title": "When the CEO Is the Weak Link",
+        "href": "/articles/when-the-ceo-is-the-weak-link/"
+      }
+    ]
+  }
+}
