@@ -1,6 +1,4 @@
 {
   "_comment": "What Google was last told for each job page. Written by scripts/notify_google_indexing.py; do not edit by hand.",
-  "urls": {
-    "https://tolnigeria.com/apply/home-chef/": "4c9b5512360541df"
-  }
+  "urls": {}
 }
