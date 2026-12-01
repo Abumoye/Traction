@@ -1,0 +1,332 @@
+{
+  "compact": true,
+  "_route": {
+    "template": "flex.html",
+    "output": "services/employee-training/anti-bribery/index.html",
+    "url": "/services/employee-training/anti-bribery/"
+  },
+  "meta": {
+    "title": "Anti-Bribery and Facilitation Payments Training in Nigeria | Traction Outsourcing",
+    "description": "A one-day, in-house anti-bribery training for Nigerian companies. Your staff learn the law, where the risk sits in their roles, and how to say no without stopping the business. Physical or online, with certificates.",
+    "image": "/images/og/og-anti-bribery-training.jpg",
+    "image_alt": "Anti-Bribery and Facilitation Payments Training by Traction Outsourcing: an envelope with a naira sign inside a no symbol, labelled 'something for the boys'."
+  },
+  "hero": {
+    "eyebrow": "Corporate Training · 1 Day · Physical or Online",
+    "headline": "Anti-Bribery and Facilitation Payments Training.",
+    "sub": "Your staff are asked for \"something for the boys\" more often than you think. This one-day training shows them what the law says, where the risk sits in their own roles, and how to say no without stopping the business from moving.",
+    "back": {
+      "href": "/services/employee-training/",
+      "label": "Corporate Training"
+    },
+    "actions": [
+      {
+        "label": "Book Your Team's Training",
+        "popup": true,
+        "style": "btn-primary"
+      },
+      {
+        "label": "See What It Covers",
+        "href": "#modules",
+        "style": "btn-ghost"
+      }
+    ],
+    "image": "/images/articles/anti-bribery-facilitation-payments-training.jpg",
+    "image_alt": "Anti-Bribery and Facilitation Payments Training by Traction Outsourcing Limited."
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tolnigeria.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Corporate Training",
+          "item": "https://tolnigeria.com/services/employee-training/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Anti-Bribery and Facilitation Payments Training",
+          "item": "https://tolnigeria.com/services/employee-training/anti-bribery/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Anti-Bribery and Facilitation Payments Training",
+      "description": "A one-day in-house training for organisations in Nigeria on bribery, facilitation payments, gifts and hospitality, reporting, and building a workable anti-bribery policy under Nigerian law.",
+      "url": "https://tolnigeria.com/services/employee-training/anti-bribery/",
+      "inLanguage": "en-NG",
+      "provider": {
+        "@type": "Organization",
+        "name": "Traction Outsourcing Limited",
+        "url": "https://tolnigeria.com/",
+        "sameAs": "https://www.wikidata.org/wiki/Q140694466"
+      },
+      "hasCourseInstance": [
+        {
+          "@type": "CourseInstance",
+          "courseMode": "Onsite",
+          "courseWorkload": "PT6H",
+          "location": {
+            "@type": "Place",
+            "name": "Traction Outsourcing Limited",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "26 Algiers Street, Wuse Zone 5",
+              "addressLocality": "Abuja",
+              "addressRegion": "FCT",
+              "addressCountry": "NG"
+            }
+          }
+        },
+        {
+          "@type": "CourseInstance",
+          "courseMode": "Online",
+          "courseWorkload": "PT6H"
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "category": "Paid",
+        "priceCurrency": "NGN",
+        "price": "600000",
+        "description": "From ₦600,000 for a team of 5 (physical)",
+        "url": "https://tolnigeria.com/services/employee-training/anti-bribery/"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "type": "banner",
+      "text": "December offer: book your team's training before 15 December 2026 and get 10% off the total fee. Trainings start in January 2027, on a date your company chooses.",
+      "href": "#fees",
+      "link_text": "See the fees"
+    },
+    {
+      "type": "text",
+      "heading": "Why This Training",
+      "paragraphs": [
+        "Bribery and facilitation payments (small payments made to speed up routine things such as permits, clearances, approvals or deliveries) have become part of everyday business in many Nigerian workplaces. Many staff do not see them as wrongdoing. They see them as \"how things work.\"",
+        "The problem is that the payment is made in your company's name. When an auditor, a regulator, a bank or an international partner asks questions, \"everybody does it\" is not a defence. This training helps your organisation understand the legal, financial and reputational risks, and gives your staff practical ways to say no without stopping the business from moving."
+      ]
+    },
+    {
+      "type": "grid",
+      "heading": "The Numbers Behind It",
+      "sub": "From the 2023 national corruption survey by the National Bureau of Statistics (NBS) and the UN Office on Drugs and Crime (UNODC), published July 2024.",
+      "columns": 3,
+      "style": "stat",
+      "entries": [
+        {
+          "value": "₦721bn",
+          "label": "paid in cash bribes to public officials in Nigeria in 2023"
+        },
+        {
+          "value": "14%",
+          "label": "bribery rate involving private sector staff in 2023, up from 6% in 2019"
+        },
+        {
+          "value": "70%",
+          "label": "of Nigerians refused to pay a bribe at least once in 2023. Saying no is possible."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "heading": "What Your Team Will Be Able To Do",
+      "columns": 2,
+      "style": "icon-list",
+      "entries": [
+        {
+          "icon": "fa-scale-balanced",
+          "title": "Know the law",
+          "text": "Explain what bribery, facilitation payments, kickbacks and gratification mean under Nigerian law."
+        },
+        {
+          "icon": "fa-magnifying-glass",
+          "title": "Spot the risk",
+          "text": "Recognise the everyday situations where bribery risk shows up in their own role."
+        },
+        {
+          "icon": "fa-hand",
+          "title": "Say no with confidence",
+          "text": "Respond calmly when asked for a bribe or \"something for the boys.\""
+        },
+        {
+          "icon": "fa-gift",
+          "title": "Handle gifts properly",
+          "text": "Know when gifts and hospitality are acceptable and when they are not."
+        },
+        {
+          "icon": "fa-bullhorn",
+          "title": "Report safely",
+          "text": "Raise concerns through the right internal channels without fear."
+        },
+        {
+          "icon": "fa-file-shield",
+          "title": "Build your policy",
+          "text": "Support the organisation in building a simple, workable anti-bribery policy."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "id": "modules",
+      "heading": "What the Day Covers",
+      "sub": "One full day, 10:00 am to 5:00 pm, including tea breaks and lunch. About 6 hours of training.",
+      "columns": 2,
+      "style": "plain",
+      "entries": [
+        {
+          "title": "1. Bribery in the Nigerian Workplace",
+          "text": "What bribery and facilitation payments look like in practice, why \"everybody does it\" is not a defence, and the real cost to businesses, staff and customers."
+        },
+        {
+          "title": "2. The Legal Framework",
+          "text": "The ICPC Act 2000, the EFCC Act, the Criminal Code and Penal Code provisions on corruption, and the Code of Conduct Bureau. Plus foreign laws that affect companies working with international partners, such as the UK Bribery Act and the US Foreign Corrupt Practices Act."
+        },
+        {
+          "title": "3. Where the Risk Lives",
+          "text": "Procurement, customs and clearing, permits and licences, tax, recruitment, sales and contract awards, and dealings with government officials."
+        },
+        {
+          "title": "4. Case Studies and Group Discussion",
+          "text": "Real Nigerian scenarios worked through in small groups."
+        },
+        {
+          "title": "5. Gifts, Hospitality and Conflicts of Interest",
+          "text": "Where the line sits: festive season gifts, \"appreciation,\" family connections and personal relationships with suppliers."
+        },
+        {
+          "title": "6. Saying No Without Stopping the Business",
+          "text": "Practical scripts and role play for handling pressure from officials, clients and colleagues, and how to escalate and document a demand."
+        },
+        {
+          "title": "7. Reporting and Whistleblowing",
+          "text": "Internal reporting channels, protection for whistleblowers, and how managers should respond when a concern is raised."
+        },
+        {
+          "title": "8. Building Your Anti-Bribery Policy",
+          "text": "The key parts of a simple anti-bribery policy, due diligence on third parties, record keeping and next steps. Closing assessment and certificates."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Want this for your team in January?",
+      "text": "Book before 15 December 2026 and get 10% off the total fee.",
+      "button": "Book Your Team's Training",
+      "popup": true
+    },
+    {
+      "type": "bullet-columns",
+      "lists": [
+        {
+          "heading": "Who It Is For",
+          "items": [
+            "Companies that deal often with government agencies for permits, licences, import clearance or approvals",
+            "Oil and gas, construction, real estate and engineering firms",
+            "Logistics, clearing and forwarding companies",
+            "Banks, fintechs, insurance companies and other financial institutions",
+            "Manufacturing and FMCG companies with large procurement and distribution teams",
+            "Hotels, restaurants, lounges and other hospitality businesses",
+            "Companies working with, or seeking to work with, international partners and donors",
+            "NGOs and development organisations managing donor funds"
+          ]
+        },
+        {
+          "heading": "Who Should Attend",
+          "items": [
+            "Senior management",
+            "HR, finance and procurement",
+            "Sales, legal and compliance",
+            "Internal audit, admin and operations",
+            "Frontline staff who deal directly with officials or suppliers"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "heading": "How It Works",
+      "columns": 3,
+      "style": "plain",
+      "entries": [
+        {
+          "title": "Physical or online",
+          "text": "In Abuja, hold it at our office in Wuse Zone 5 at no extra charge, or at your office for an added ₦25,000 transport charge. Outside Abuja, we come to your location and you cover our team's travel and accommodation directly."
+        },
+        {
+          "title": "Your date",
+          "text": "In-house sessions start in January 2027. Your company picks the date that suits your team."
+        },
+        {
+          "title": "Certificates",
+          "text": "Every participant gets a certificate of participation from Traction Outsourcing Limited. Up to 25 participants per session is recommended."
+        }
+      ]
+    },
+    {
+      "type": "raw-text",
+      "id": "fees",
+      "heading": "Fees",
+      "paragraphs": [
+        "Every session has a base fee of ₦350,000, plus a fee for each participant. The rate per participant drops as your group grows, and each rate applies only to the participants within that band.",
+        "December offer: book before 15 December 2026 and get 10% off the total fee. For SMEs, the total fee is negotiable."
+      ],
+      "list": [
+        "1st to 10th participant: ₦50,000 each (physical) or ₦45,000 each (online)",
+        "11th to 20th participant: ₦45,000 each (physical) or ₦40,500 each (online)",
+        "21st participant and above: ₦40,000 each (physical) or ₦36,000 each (online)",
+        "Example totals before discount: 5 people ₦600,000 physical or ₦575,000 online; 10 people ₦850,000 or ₦800,000; 15 people ₦1,075,000 or ₦1,002,500; 25 people ₦1,500,000 or ₦1,385,000."
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Common Questions",
+      "entries": [
+        {
+          "q": "What exactly is a facilitation payment?",
+          "a": "It is a small payment made to speed up something routine that should happen anyway, such as a permit, a clearance, an approval or a delivery. Many staff see it as normal, but under Nigerian law it can still count as bribery or gratification, and it is a crime under laws like the UK Bribery Act if your company works with UK partners."
+        },
+        {
+          "q": "Can we choose our own date?",
+          "a": "Yes. The training is in-house, so your company picks the date. Sessions start in January 2027."
+        },
+        {
+          "q": "How does the December discount work?",
+          "a": "Book your team's training before 15 December 2026 and you get 10% off the total fee, even if the training itself holds in January or later."
+        },
+        {
+          "q": "Can we do it online?",
+          "a": "Yes. The same content is available as a live online session, at a slightly lower per-participant rate."
+        },
+        {
+          "q": "We are a small business. Is this for us?",
+          "a": "Yes. Small teams face the same demands at permit offices, ports and client procurement desks. For SMEs, the total fee is negotiable."
+        }
+      ]
+    }
+  ],
+  "final_cta": {
+    "title": "Protect Your Business, Not Just Your Conscience",
+    "text": "Book before 15 December 2026 to get 10% off. Training starts in January on a date you choose.",
+    "button": "Book Your Team's Training",
+    "popup": true
+  },
+  "lead_popup": {
+    "title": "Book Your Team's Anti-Bribery Training",
+    "sub": "Leave your details and we will call you to agree the date, group size and format. Book before 15 December 2026 to get 10% off.",
+    "button": "Book My Team"
+  }
+}

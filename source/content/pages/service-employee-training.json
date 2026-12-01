@@ -30,6 +30,12 @@
   },
   "sections": [
     {
+      "type": "banner",
+      "text": "New: Anti-Bribery and Facilitation Payments Training. Book before 15 December 2026 and get 10% off.",
+      "href": "/services/employee-training/anti-bribery/",
+      "link_text": "See the training"
+    },
+    {
       "type": "text",
       "heading": "Our Training Catalogue",
       "sub": "Certificate courses across five tracks, delivered online or in person.",
