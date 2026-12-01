@@ -40,6 +40,16 @@
       "type": "job-cards",
       "jobs": [
         {
+          "title": "Field Sales Officer",
+          "location": "Abuja",
+          "salary": "₦100,000/month + commission",
+          "href": "/apply/field-sales-officer/",
+          "active": true,
+          "icon": "fa-handshake",
+          "image": "/images/jobs/field-sales-officer.jpg",
+          "image_alt": "Smiling man in a light-blue shirt and a woman in a white hijab beside the Traction Outsourcing logo and an Apply Now button, for the Field Sales Officer job"
+        },
+        {
           "title": "Customer Service",
           "location": "Wuse 2, Abuja",
           "salary": "₦100,000/month",

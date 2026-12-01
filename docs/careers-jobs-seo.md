@@ -15,25 +15,17 @@ All open roles live in one file: `source/content/jobs.json`. Every build reads i
 4. Add the page URL to `sitemap.xml` and `llms.txt`.
 5. Build, copy `dist/apply/...`, `dist/jobs.json` and `dist/jobs.xml` to the repo root (the auto-build does this on push).
 
-## Closing dates (automatic)
+## No expiry dates
 
-Every job closes by itself **14 working days after its `datePosted`** (the posting day is not counted; Saturdays, Sundays and the public holidays listed in `source/content/holidays.json` are skipped). Nothing needs to be typed in `jobs.json`:
-
-- The closing date is written into the `JobPosting` markup as `validThrough` (end of that day, Nigeria time), into both feeds (`validThrough` / `<expirationdate>`), and onto the job page ("Closing date: 22 October 2026.") and the job card on `/apply/` ("Closes 22 Oct 2026").
-- The site rebuilds every night just after midnight (Nigeria time). The first build after the closing date takes the job off: the page loses its markup and its application form and says "Applications for this role have closed", the card on `/apply/` turns grey (its details stay visible) and its button reads "Closed" and can no longer be clicked, and the job disappears from the feeds.
-- Google is told through the Indexing API (see `docs/google-indexing-api-setup.md`) so it drops the listing quickly.
-
-Optional per-job settings in `jobs.json`: `"workingDaysOpen": 10` to use a different number of working days, or `"validThrough": "2026-11-05"` to set an exact closing date.
-
-Add Eid and other government-announced holidays to `holidays.json` when they are announced; the closing dates of open jobs move automatically on the next build.
+Jobs no longer expire. A job with `"status": "open"` in `jobs.json` stays open, with its page, form, card and feed entry, until someone closes it by hand (see "Close a job" below). Nothing is shown about a closing date: there is no "Closes ..." line on the card, no "Closing soon" badge, no "Closing date" sentence on the job page, and the `JobPosting` markup and both feeds carry no `validThrough` / `<expirationdate>`. `workingDaysOpen`, `validThrough` and `content/holidays.json` are no longer used.
 
 ## Remote jobs
 
 Set `"remote": true` on a job and leave out `locality`, `region` and `streetAddress`. The markup then uses `jobLocationType: TELECOMMUTE` with Nigeria as the allowed applicant country, and the feeds say "remote". The visible page must also say the role is remote.
 
-## Close a job early
+## Close a job
 
-Change its `"status"` to `"closed"` in `jobs.json`. On the next build it is treated exactly like an expired job (markup, form and feed entries removed). Also deactivate its card on `apply.json` if you like, and update `sitemap.xml` and `llms.txt`. Closed jobs left online with live markup are treated by Google as stale listings.
+Change its `"status"` to `"closed"` in `jobs.json`. On the next build the page loses its markup and its application form and says "Applications for this role have closed", the card on `/apply/` turns grey and its button reads "Closed", and the job disappears from the feeds. Also deactivate its card on `apply.json` if you like, and update `sitemap.xml` and `llms.txt`. Closed jobs left online with live markup are treated by Google as stale listings.
 
 ## After publishing
 

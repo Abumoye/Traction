@@ -54,6 +54,9 @@ sheet used by the other forms on the site. It powers:
   2 to 10, Do you have a culinary school certificate Yes/No, Instagram page handle, CV upload as PDF). formType
   `apply-home-chef`; entries are saved on their own tab named **Home Chef**. The Instagram handle is saved as
   `@name` (or `None` if the candidate has no page).
+- `/apply/field-sales-officer/` — the **Field Sales Officer (Abuja)** application, 9 questions (Full Name, Gender, Age,
+  Phone, Email, Can you resume immediately, Do you currently live in Abuja, Years of sales experience, CV upload as
+  PDF). formType `apply-field-sales-officer`; entries are saved on their own tab named **Field Sales Officer**.
 
 Every submission is saved as a row in a Google Sheet, and the uploaded CV
 is saved as a PDF file in a dedicated Google Drive folder, with a link to
@@ -167,6 +170,10 @@ function doPost(e) {
 
   if (data.formType === 'apply-home-chef') {
     return handleApplyHomeChef(data);
+  }
+
+  if (data.formType === 'apply-field-sales-officer') {
+    return handleApplyFieldSalesOfficer(data);
   }
 
   return ContentService.createTextOutput(
@@ -776,6 +783,66 @@ function handleApplyAccountant(data) {
   sheet.getRange(row, 6).setNumberFormat('@').setValue(phone);
   // Keep "5", "6"... as text so Sheets never turns the answer into a number or date.
   sheet.getRange(row, 11).setNumberFormat('@').setValue(yearsExperience);
+
+  return ContentService.createTextOutput(
+    JSON.stringify({ status: 'success' })
+  ).setMimeType(ContentService.MimeType.JSON);
+}
+
+/* ================= FIELD SALES OFFICER (ABUJA) ================= */
+
+// Own tab in this spreadsheet ("Field Sales Officer"), created automatically with its header row
+// on the first application. Years of sales experience is a drop-down answer ("None", "Less than
+// 1 year", "1 to 2 years", ...) saved as text so Sheets never turns it into a date. CV is PDF
+// only, saved in the same Drive folder as the other CVs.
+var FSO_ROLE = 'Field Sales Officer';
+var FSO_HEADERS = [
+  'Timestamp', 'Role', 'Full Name', 'Gender', 'Age',
+  'Phone Number', 'Email', 'Can Resume Immediately', 'Lives in Abuja',
+  'Years of Sales Experience', 'CV Link'
+];
+
+function getFieldSalesOfficerSheet() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sheet = ss.getSheetByName(FSO_ROLE);
+  if (!sheet) sheet = ss.insertSheet(FSO_ROLE);
+
+  var current = sheet.getLastColumn() > 0 ? sheet.getRange(1, 1, 1, FSO_HEADERS.length).getValues()[0] : [];
+  if (current.join('|') !== FSO_HEADERS.join('|')) {
+    sheet.getRange(1, 1, 1, FSO_HEADERS.length).setValues([FSO_HEADERS]).setFontWeight('bold');
+    sheet.setFrozenRows(1);
+    // Phone column is plain text so the leading 0 (e.g. 08052033145) is kept.
+    sheet.getRange(2, 6, sheet.getMaxRows() - 1, 1).setNumberFormat('@');
+  }
+  return sheet;
+}
+
+function handleApplyFieldSalesOfficer(data) {
+  var sheet = getFieldSalesOfficerSheet();
+
+  var fullName = (data.fullName || '').toString().trim();
+  var gender = (data.gender || '').toString().trim();
+  var age = Number((data.age || '').toString().replace(/\D/g, '')) || '';
+  var phone = (data.phone || '').toString().replace(/\D/g, '');
+  var email = (data.email || '').toString().trim();
+  var resumeImmediately = (data.resumeImmediately || '').toString().trim();
+  var livesInAbuja = (data.livesInAbuja || '').toString().trim();
+  var yearsExperience = (data.yearsExperience || '').toString().trim();
+
+  // CV: PDF only. Anything that is not a real PDF is not saved to Drive, and
+  // the row says so (the website already blocks these; this is the backstop).
+  var cvLink = '';
+  try {
+    cvLink = saveCvToDrive(data.cvBase64, data.cvFileName, 'application/pdf', fullName, true);
+  } catch (err) {
+    Logger.log('CV upload failed: ' + err);
+    cvLink = 'Upload failed or not a PDF - contact applicant for CV';
+  }
+
+  sheet.appendRow([new Date(), FSO_ROLE, fullName, gender, age, phone, email, resumeImmediately, livesInAbuja, yearsExperience, cvLink]);
+  var row = sheet.getLastRow();
+  sheet.getRange(row, 6).setNumberFormat('@').setValue(phone);
+  sheet.getRange(row, 10).setNumberFormat('@').setValue(yearsExperience);
 
   return ContentService.createTextOutput(
     JSON.stringify({ status: 'success' })
