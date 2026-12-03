@@ -52,6 +52,7 @@
         var sec = card.closest('.training-sec');
         return {
             id: card.getAttribute('data-course-id'),
+            href: card.getAttribute('data-href') || '',
             title: card.getAttribute('data-title'),
             duration: card.getAttribute('data-duration'),
             mode: card.getAttribute('data-mode'),
@@ -75,6 +76,8 @@
         $('courseModalBanner').innerHTML = c.banner
             ? '<img src="' + esc(c.banner) + '" alt="' + esc(c.bannerAlt) + '" width="2400" height="600">'
             : '<div class="training-banner-fallback" aria-hidden="true"><i class="fas ' + esc(c.icon) + '"></i></div>';
+        var full = $('courseModalFull');
+        if (full) { full.hidden = !c.href; if (c.href) full.setAttribute('href', c.href); }
         $('courseModalRegister').onclick = function () { courseModal.close(); openForm(c); };
         courseModal.showModal();
         courseModal.scrollTop = 0;
