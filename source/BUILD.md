@@ -188,6 +188,8 @@ To use it on another `flex.html` page: add a `"lead_popup": {"title", "sub", "bu
 
 Per-item buttons: a grid card or a property-grid card can carry `"popup": "<what it is about>"` instead of an `href`. The button then opens the same pop-up, shows "Enquiring about: <text>", and appends " | <text>" to `sourcePage` so the Leads sheet and the email say which property, plot or plan the enquiry was for. A hero action can use `"training_popup": "specialized"` to open the Employee Training specialized-request form. Used on: Employee Training, Traction Properties (hub, For Rent, Houses For Sale, Estate Lands) and Recruitment Services. The site footer still has its WhatsApp link.
 
+Training course cards (`training-track` section) can carry an optional `"href"` (and `"href_label"`) when the course also has its own page: the card then shows a "Full details and fees" link and the course pop-up gets the same button. Used for Anti-Bribery and Facilitation Payments Training in Leadership & Management Development.
+
 ## Service page extras (service.html: optional, for SEO and AI answers)
 
 A service page JSON (for example `service-staff-outsourcing.json`) can carry, beside the usual keys:

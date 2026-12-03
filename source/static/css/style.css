@@ -1085,6 +1085,14 @@ body.brand-properties {
 .course-more:hover i { transform: translateX(4px); }
 .course-more:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 4px; }
 .course-register { position: relative; z-index: 2; padding: 10px 20px; font-size: 14px; }
+.course-fulllink {
+  position: relative; z-index: 2; align-self: flex-start; display: inline-flex; align-items: center; gap: 6px;
+  margin: -6px 0 16px; font-size: 13.5px; font-weight: 600; color: var(--ink-soft); text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.course-fulllink i { font-size: 11px; color: var(--orange); }
+.course-modal-actions [hidden] { display: none; }
+.course-fulllink:hover { color: var(--orange); }
 
 .course-modal {
   border: none; border-radius: var(--r-lg); padding: 0; width: calc(100% - 32px); max-width: 720px;
