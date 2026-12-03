@@ -45,7 +45,7 @@
       "type": "training-track",
       "id": "leadership-management",
       "heading": "Leadership & Management Development",
-      "sub": "4 courses",
+      "sub": "5 courses",
       "icon": "fa-people-group",
       "banner_alt": "Traction Outsourcing banner for Leadership & Management Development training",
       "courses": [
@@ -94,6 +94,20 @@
             "Activities and habits that build trust and open communication",
             "How to spot and fix what is slowing your team down",
             "Simple ways to improve teamwork across roles and departments"
+          ]
+        },
+        {
+          "id": "anti-bribery-and-facilitation-payments",
+          "title": "Anti-Bribery and Facilitation Payments Training",
+          "duration": "1 Day",
+          "mode": "Online/Physical",
+          "href": "/services/employee-training/anti-bribery/",
+          "gets": [
+            "A clear understanding of bribery, facilitation payments, kickbacks and gratification under Nigerian law",
+            "The ability to spot where bribery risk sits in your own role, from procurement and permits to customs and contracts",
+            "Practical ways to say no when asked for \"something for the boys\" without stopping the business",
+            "Clear rules on gifts, hospitality and conflicts of interest",
+            "Safe internal reporting and whistleblowing, and the basics of a workable anti-bribery policy"
           ]
         }
       ],

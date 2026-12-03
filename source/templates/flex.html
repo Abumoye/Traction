@@ -58,13 +58,14 @@
       {% if sec.sub %}<p class="section-sub reveal">{{ sec.sub }}</p>{% endif %}
       <div class="grid grid-3 course-grid">
         {% for c in sec.courses %}
-        <article class="card course-card reveal" data-course-id="{{ c.id }}" data-title="{{ c.title | e }}" data-duration="{{ c.duration | e }}" data-mode="{{ c.mode | e }}">
+        <article class="card course-card reveal" data-course-id="{{ c.id }}" data-title="{{ c.title | e }}" data-duration="{{ c.duration | e }}" data-mode="{{ c.mode | e }}"{% if c.href %} data-href="{{ c.href }}"{% endif %}>
           <div class="icon-badge"><i class="fas {{ sec.icon | default('fa-graduation-cap') }}" aria-hidden="true"></i></div>
           <h3><button type="button" class="course-open" data-course-open>{{ c.title }}</button></h3>
           <div class="course-meta">
             <span class="course-chip"><i class="fa-regular fa-clock" aria-hidden="true"></i> {{ c.duration }}</span>
             {% if c.mode %}<span class="course-chip"><i class="fas fa-location-dot" aria-hidden="true"></i> {{ c.mode }}</span>{% endif %}
           </div>
+          {% if c.href %}<a class="course-fulllink" href="{{ c.href }}">{{ c.href_label | default('Full details and fees') }} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>{% endif %}
           <div class="course-actions">
             <button type="button" class="course-more" data-course-open>What you will get <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
             <button type="button" class="btn btn-primary course-register" data-course-register>Register</button>
@@ -544,6 +545,7 @@
     <p class="course-modal-note"><i class="fas fa-certificate" aria-hidden="true"></i> Every course ends with a certificate.</p>
     <div class="course-modal-actions">
       <button type="button" class="btn btn-primary" id="courseModalRegister">Register for this course</button>
+      <a class="btn btn-secondary" id="courseModalFull" href="#" hidden>Full details and fees</a>
       <button type="button" class="btn btn-ghost" data-close-dialog>Close</button>
     </div>
   </div>
