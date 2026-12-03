@@ -58,7 +58,7 @@
       {% if sec.sub %}<p class="section-sub reveal">{{ sec.sub }}</p>{% endif %}
       <div class="grid grid-3 course-grid">
         {% for c in sec.courses %}
-        <article class="card course-card reveal" data-course-id="{{ c.id }}" data-title="{{ c.title | e }}" data-duration="{{ c.duration | e }}" data-mode="{{ c.mode | e }}"{% if c.href %} data-href="{{ c.href }}"{% endif %}>
+        <article class="card course-card reveal" id="course-{{ c.id }}" data-course-id="{{ c.id }}" data-title="{{ c.title | e }}" data-duration="{{ c.duration | e }}" data-mode="{{ c.mode | e }}"{% if c.href %} data-href="{{ c.href }}"{% endif %}>
           <div class="icon-badge"><i class="fas {{ sec.icon | default('fa-graduation-cap') }}" aria-hidden="true"></i></div>
           <h3><button type="button" class="course-open" data-course-open>{{ c.title }}</button></h3>
           <div class="course-meta">

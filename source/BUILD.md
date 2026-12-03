@@ -190,6 +190,8 @@ Per-item buttons: a grid card or a property-grid card can carry `"popup": "<what
 
 Training course cards (`training-track` section) can carry an optional `"href"` (and `"href_label"`) when the course also has its own page: the card then shows a "Full details and fees" link and the course pop-up gets the same button. Used for Anti-Bribery and Facilitation Payments Training in Leadership & Management Development.
 
+Training catalogue and AI visibility: `build.py` generates the page's schema.org `ItemList` of `Course` items from every `training-track` section automatically (any hand-written ItemList on that page is replaced), and each card has an anchor `id="course-<course id>"`. A new or renamed course must also be added to the `## Training Catalogue` section of `llms.txt` (title, duration, mode and the 'You will get' points; courses with an `href` link to their own page). `check_site.py` fails if any catalogue course is missing from llms.txt or from the page's Course data. A course with its own page also needs its own sitemap.xml and llms.txt entry.
+
 ## Service page extras (service.html: optional, for SEO and AI answers)
 
 A service page JSON (for example `service-staff-outsourcing.json`) can carry, beside the usual keys:

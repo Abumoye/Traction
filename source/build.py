@@ -526,6 +526,52 @@ def mark_careers_cards(data, all_jobs):
         cards.sort(key=lambda c: rank(c)[0])
 
 
+def training_iso_duration(text):
+    """'2 Days' -> P2D; '6 Weekends (12 Days)' -> P12D; '3 Weekends' -> None."""
+    m = re.search(r"(\d+)\s*Days?\b", text or "")
+    return f"P{m.group(1)}D" if m else None
+
+
+def build_training_catalogue_schema(data):
+    """ItemList of schema.org Course items built from every `training-track`
+    section on the page, so the structured data always matches the visible
+    catalogue (no hand-kept copy to forget). Each course links to its own page
+    when it has an `href`, otherwise to its card on the catalogue page."""
+    items = []
+    for sec in data.get("sections", []):
+        if sec.get("type") != "training-track":
+            continue
+        for c in sec.get("courses", []):
+            mode = c.get("mode", "")
+            modes = [m for m, k in (("online", "online"), ("onsite", "physical")) if k in mode.lower()] or ["online", "onsite"]
+            gets = c.get("gets", [])
+            course = {
+                "@type": "Course",
+                "name": c["title"],
+                "description": "Certificate course in " + sec["heading"] + " (" + c.get("duration", "") + ", " + mode.replace("/", " or ").lower() + "). You will get: " + "; ".join(g.rstrip(".") for g in gets) + ".",
+                "url": SITE_URL + (c["href"] if c.get("href") else "/services/employee-training/#course-" + c["id"]),
+                "provider": {"@type": "Organization", "name": "Traction Outsourcing Limited", "url": SITE_URL + "/"},
+                "courseMode": modes,
+                "courseWorkload": c.get("duration", ""),
+                "educationalCredentialAwarded": "Certificate",
+                "inLanguage": "en",
+                "hasCourseInstance": {"@type": "CourseInstance", "courseMode": modes[0], "location": "Nigeria"},
+            }
+            iso = training_iso_duration(c.get("duration"))
+            if iso:
+                course["timeRequired"] = iso
+            items.append({"@type": "ListItem", "position": len(items) + 1, "item": course})
+    return {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Traction Outsourcing Professional Training Catalogue",
+        "description": "Certificate training courses delivered online and in person across Abuja, Lagos, and Nigeria.",
+        "numberOfItems": len(items),
+        "itemListElement": items,
+    }
+
+
+
 def fill_home_insights(data):
     """Homepage "Latest Events & Insights": when the section is set to
     "source": "latest-articles", its cards are the newest articles (by publish
@@ -1048,6 +1094,9 @@ def render_json_page(json_path: Path):
         mark_careers_cards(data, all_jobs)
         if "CollectionPage" not in existing_types:
             schema.append(build_careers_collection_schema(open_jobs, data.get("meta", {})))
+
+    if any(sec.get("type") == "training-track" for sec in data.get("sections", [])):
+        schema = [x for x in schema if x.get("@type") != "ItemList"] + [build_training_catalogue_schema(data)]
 
     mark_event_cards(data)
     if route["url"] == "/":

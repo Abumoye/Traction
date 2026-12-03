@@ -95,6 +95,24 @@ def main():
             if j.get("status") != "open" and line and "CLOSED" not in line:
                 problems.append(f"closed job described as open in llms.txt: {j['url']}")
 
+    # Every course in the training catalogue must be in llms.txt and in the
+    # hub page's Course structured data (both are read by AI assistants).
+    tfile = os.path.join(HERE, "content", "pages", "service-employee-training.json")
+    if os.path.exists(tfile):
+        tdata = json.load(open(tfile, encoding="utf-8"))
+        hub = pages.get("/services/employee-training/", "")
+        for sec in tdata.get("sections", []):
+            if sec.get("type") != "training-track":
+                continue
+            for c in sec.get("courses", []):
+                if c["title"] not in ll:
+                    problems.append(f"training course missing from llms.txt: {c['title']}")
+                if '"name": "' + c["title"].replace("&", "\\u0026") not in hub and c["title"] not in hub:
+                    problems.append(f"training course missing from hub page: {c['title']}")
+                if '"@type": "Course"' not in hub:
+                    problems.append("hub page has no Course structured data")
+                    break
+
     for u, h in sorted(public.items()):
         miss = []
         if not re.search(r"<title>.+?</title>", h, re.S):
